@@ -2,17 +2,11 @@
 
 # Hi there, I'm Shawn Wang 👋
 
-<a href="https://github.com/shawnwang15">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%7C+AI+Architecture+Explorer;Building+Open-Source+Tools+%26+AI-Native+Interfaces;JavaScript+%C2%B7+TypeScript+%C2%B7+Java+%C2%B7+Vue+%C2%B7+React" alt="Typing SVG" />
-</a>
+<a href="https://github.com/shawnwang15"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00D8FF&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%7C+AI+Architecture+Explorer;Building+Open-Source+Tools+%26+AI-Native+Interfaces;JavaScript+%C2%B7+TypeScript+%C2%B7+Java+%C2%B7+Vue+%C2%B7+React" alt="Typing SVG" /></a>
 
 <p>
-  <a href="https://github.com/shawnwang15">
-    <img src="https://img.shields.io/badge/GitHub-shawnwang15-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:shawnwang15@163.com">
-    <img src="https://img.shields.io/badge/Email-shawnwang15%40163.com-007ACC?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://github.com/shawnwang15"><img src="https://img.shields.io/badge/GitHub-shawnwang15-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:shawnwang15@163.com"><img src="https://img.shields.io/badge/Email-shawnwang15%40163.com-007ACC?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
